@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Search, Recycle, Info, Coffee, Moon, GraduationCap, ChevronRight } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { items, type Item } from '@/data/items';
 import { SupportModal } from '@/components/SupportModal';
 import { HeroBanner } from '@/components/HeroBanner';
@@ -222,6 +223,7 @@ export default function App() {
 
       <ItemModal item={selected} onClose={() => setSelected(null)} />
       <SupportModal open={supportOpen} onClose={() => setSupportOpen(false)} />
+      <SpeedInsights />
 
       <nav className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-line">
         <div className="mx-auto grid max-w-3xl grid-cols-4">
